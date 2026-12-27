@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://jedroseman.com"><img src="https://img.shields.io/badge/jedroseman.com-238636?style=for-the-badge" alt="Website"></a>
+  <a href="https://jedroseman.com"><img src="https://img.shields.io/badge/Website-238636?style=for-the-badge" alt="Website"></a>
   <a href="https://www.linkedin.com/in/jedroseman"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="mailto:jedrose@umich.edu"><img src="https://img.shields.io/badge/Email-30363d?style=for-the-badge" alt="Email"></a>
 </p>
@@ -12,13 +12,28 @@ Looking for a Summer 2027 internship in hardware or forward deployed engineering
 
 ## Projects
 
-| | |
-| --- | --- |
-| 🏀 **[Certified](https://playcertified.app)** | An iPhone app where fans rate NBA starters and get scored against the crowd. Live on the App Store.<br>`React Native` `TypeScript` `Supabase` |
-| 🛰️ **MDT Intelligence Hub** | The member portal for Michigan Defense Technology, built solo.<br>`React` `TypeScript` `Palantir Foundry` |
-| 🤖 **[warehouse-vision-robot](https://github.com/jedrose/warehouse-vision-robot)** | A robot that maps a warehouse with LiDAR, running on a motor drive board I designed.<br>`ROS 2` `C++` `KiCad` |
-| 📡 **[pocket-radar](https://github.com/jedrose/pocket-radar)** | The Call of Duty heartbeat sensor, for real.<br>`ESP32` `mmWave radar` `C++` |
-| 🕹️ **[jed-portfolio](https://github.com/jedrose/jed-portfolio)** | My site, built as a 16-bit arcade.<br>`React` `Vite` `Tailwind` |
+<table>
+  <tr>
+    <td align="center" width="60"><h2>🏀</h2></td>
+    <td><b><a href="https://playcertified.app">Certified</a></b><br>An iPhone app where fans rate NBA starters and get scored against the crowd. Live on the App Store.<br><sub>React Native · TypeScript · Supabase</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="60"><h2>🛰️</h2></td>
+    <td><b>MDT Intelligence Hub</b><br>The member portal for Michigan Defense Technology, built solo.<br><sub>React · TypeScript · Palantir Foundry</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="60"><h2>🤖</h2></td>
+    <td><b><a href="https://github.com/jedrose/warehouse-vision-robot">warehouse-vision-robot</a></b><br>A robot that maps a warehouse with LiDAR, running on a motor drive board I designed.<br><sub>ROS 2 · C++ · KiCad</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="60"><h2>📡</h2></td>
+    <td><b><a href="https://github.com/jedrose/pocket-radar">pocket-radar</a></b><br>The Call of Duty heartbeat sensor, for real.<br><sub>ESP32 · mmWave radar · C++</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="60"><h2>🕹️</h2></td>
+    <td><b><a href="https://github.com/jedrose/jed-portfolio">jed-portfolio</a></b><br>My site, built as a 16-bit arcade.<br><sub>React · Vite · Tailwind</sub></td>
+  </tr>
+</table>
 
 ## Also
 

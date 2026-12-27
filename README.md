@@ -1,17 +1,53 @@
 # Hey, I'm Jed
 
-I'm an electrical engineering student at Michigan ('28). I build hardware and the software that runs it. Right now that's a warehouse robot with a motor drive board I designed, and a handheld radar that tracks people with a 60 GHz sensor.
+I'm an electrical engineering student at Michigan ('28). I build hardware and the software that runs it. Right now that's a warehouse robot with a motor drive board I designed, a handheld radar, and a live NBA rating app.
 
 I'm looking for a Summer 2027 internship in hardware or forward deployed engineering.
 
 ## Projects
 
-| Project | What it is | Built with | Status |
-| --- | --- | --- | --- |
-| [warehouse-vision-robot](https://github.com/jedrose/warehouse-vision-robot) | A four-wheel robot that maps a warehouse with LiDAR | ROS 2, Raspberry Pi 5, Pico 2, KiCad | LiDAR working, drive board ordered, hasn't driven yet |
-| [pocket-radar](https://github.com/jedrose/pocket-radar) | The Call of Duty heartbeat sensor, for real. Tracks up to 3 people and reads heart rate up close | ESP32-C6, mmWave radar, C++ | Working, handheld case in progress |
-| MDT Intelligence Hub (private repo) | The member portal for Michigan Defense Technology, which I built solo: meeting check-in, hour logging, teams, role-based access and a board dashboard | React, TypeScript, Vite | Built, moving its data onto Palantir Foundry |
-| [jed-portfolio](https://github.com/jedrose/jed-portfolio) | My site, built as a 16-bit arcade you walk around in | React, Vite, Tailwind | Live at [jedroseman.com](https://jedroseman.com) |
+### Certified (private repo)
+
+Fans rate NBA starters live during the game, then get scored on how close they landed to the crowd. Built with a partner.
+
+- React Native with Expo and TypeScript, one codebase for iOS and web
+- Supabase backend: Postgres with row level security on every table, schema changes shipped as versioned migrations
+- Local database runs in Docker, and CI applies every migration to a throwaway database so a broken one fails the build
+- Google sign-in and email code sign-in
+- Web deploys on Vercel with a preview link for every pull request, iOS build distributed through Apple
+
+### MDT Intelligence Hub (private repo)
+
+The member portal for Michigan Defense Technology. I built it solo.
+
+- React and TypeScript, built with Vite
+- Meeting check-in by code or QR, hour logging, teams with join requests, a member directory and a board dashboard
+- Role-based access for members, team leads, board and invited partners, with every rule in one place
+- Data layer written against a single client interface with contract tests, so the sample data can be swapped for a Palantir Foundry Ontology
+- Type-check, tests and build run on every pull request
+
+### [warehouse-vision-robot](https://github.com/jedrose/warehouse-vision-robot)
+
+A four-wheel robot that maps a warehouse with LiDAR. The goal is for it to drive the aisles and scan inventory barcodes on its own.
+
+- ROS 2 Jazzy on a Raspberry Pi 5, with SLAM mapping from an RPLIDAR A1
+- Custom motor drive board designed in KiCad around a Raspberry Pi Pico 2, with encoders, IMU and a hardware e-stop
+- Firmware tested against a simulated robot on a PC, odometry logic covered by pytest
+- Status: LiDAR working, drive board ordered, hasn't driven yet
+
+### [pocket-radar](https://github.com/jedrose/pocket-radar)
+
+The Call of Duty heartbeat sensor, for real. It tracks up to 3 people on a sweeping radar display and reads heart rate up close.
+
+- 60 GHz mmWave radar on an ESP32-C6, written in C++
+- 128x128 OLED over hardware I2C at 400 kHz, which took the display from 1 fps to 16 fps
+- Status: working, handheld case designed in CadQuery and waiting to be printed
+
+### [jed-portfolio](https://github.com/jedrose/jed-portfolio)
+
+My site, built as a 16-bit arcade you walk around in. Live at [jedroseman.com](https://jedroseman.com).
+
+- Canvas-based React with Vite and Tailwind, deployed on Vercel
 
 ## Outside of GitHub
 
@@ -21,9 +57,10 @@ I'm looking for a Summer 2027 internship in hardware or forward deployed enginee
 
 ## Tools
 
-**Languages:** C++, Python, JavaScript
-**Hardware:** ROS 2, Arduino, ESP32, KiCad, PCB prototyping
-**Design:** Onshape, MATLAB
+- **Languages:** C++, Python, TypeScript, JavaScript, SQL
+- **Software:** React, React Native, Supabase, Postgres, Docker, Vercel, GitHub Actions
+- **Hardware:** ROS 2, Arduino, ESP32, KiCad, PCB prototyping
+- **Design:** Onshape, MATLAB
 
 ## Find me
 

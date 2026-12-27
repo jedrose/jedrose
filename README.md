@@ -6,15 +6,15 @@ I'm looking for a Summer 2027 internship in hardware or forward deployed enginee
 
 ## Projects
 
-### Certified (private repo)
+### [Certified](https://playcertified.app) (private repo)
 
-Fans rate NBA starters live during the game, then get scored on how close they landed to the crowd. Built with a partner.
+Fans rate NBA starters live during the game, then get scored on how close they landed to the crowd. Live on the App Store. Built with a partner.
 
 - React Native with Expo and TypeScript, one codebase for iOS and web
 - Supabase backend: Postgres with row level security on every table, schema changes shipped as versioned migrations
 - Local database runs in Docker, and CI applies every migration to a throwaway database so a broken one fails the build
 - Google sign-in and email code sign-in
-- Web deploys on Vercel with a preview link for every pull request, iOS build distributed through Apple
+- Web deploys on Vercel with a preview link for every pull request, iOS releases go through TestFlight to the App Store
 
 ### MDT Intelligence Hub (private repo)
 

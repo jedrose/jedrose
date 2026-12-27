@@ -14,23 +14,23 @@ Looking for a Summer 2027 internship in hardware or forward deployed engineering
 
 <table>
   <tr>
-    <td align="center" width="60"><h2>🏀</h2></td>
+    <td align="center" width="84"><img src="assets/icon-certified.svg" width="60" height="60" alt=""></td>
     <td><b><a href="https://playcertified.app">Certified</a></b><br>An iPhone app where fans rate NBA starters and get scored against the crowd. Live on the App Store.<br><sub>React Native · TypeScript · Supabase</sub></td>
   </tr>
   <tr>
-    <td align="center" width="60"><h2>🛰️</h2></td>
+    <td align="center" width="84"><img src="assets/icon-hub.svg" width="60" height="60" alt=""></td>
     <td><b>MDT Intelligence Hub</b><br>The member portal for Michigan Defense Technology, built solo.<br><sub>React · TypeScript · Palantir Foundry</sub></td>
   </tr>
   <tr>
-    <td align="center" width="60"><h2>🤖</h2></td>
+    <td align="center" width="84"><img src="assets/icon-robot.svg" width="60" height="60" alt=""></td>
     <td><b><a href="https://github.com/jedrose/warehouse-vision-robot">warehouse-vision-robot</a></b><br>A robot that maps a warehouse with LiDAR, running on a motor drive board I designed.<br><sub>ROS 2 · C++ · KiCad</sub></td>
   </tr>
   <tr>
-    <td align="center" width="60"><h2>📡</h2></td>
+    <td align="center" width="84"><img src="assets/icon-radar.svg" width="60" height="60" alt=""></td>
     <td><b><a href="https://github.com/jedrose/pocket-radar">pocket-radar</a></b><br>The Call of Duty heartbeat sensor, for real.<br><sub>ESP32 · mmWave radar · C++</sub></td>
   </tr>
   <tr>
-    <td align="center" width="60"><h2>🕹️</h2></td>
+    <td align="center" width="84"><img src="assets/icon-arcade.svg" width="60" height="60" alt=""></td>
     <td><b><a href="https://github.com/jedrose/jed-portfolio">jed-portfolio</a></b><br>My site, built as a 16-bit arcade.<br><sub>React · Vite · Tailwind</sub></td>
   </tr>
 </table>
@@ -40,3 +40,7 @@ Looking for a Summer 2027 internship in hardware or forward deployed engineering
 - Founder of [Michigan Defense Technology](https://github.com/Michigan-Defense-Tech)
 - Product manager intern at First Financial Bank USA, Summer 2026
 - VP of Consulting at Ascend Consulting Group
+
+<p align="center">
+  <img src="assets/trace.svg" alt="" width="100%">
+</p>
